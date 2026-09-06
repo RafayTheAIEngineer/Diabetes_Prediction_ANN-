@@ -4,6 +4,9 @@
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-orange.svg)
 ![Keras Tuner](https://img.shields.io/badge/Keras%20Tuner-Hyperband-red.svg)
 
+## Live Demo
+[My App](https://diabetes-ann.streamlit.app/)
+
 ## 📌 Project Overview
 This project focuses on building a **Binary Classification Artificial Neural Network (ANN)** to predict the onset of diabetes based on diagnostic measures. The primary objective was to transition from traditional Machine Learning algorithms to Deep Learning, implementing advanced hyperparameter tuning and early stopping mechanisms to achieve 80%+ accuracy while strictly preventing model overfitting.
 
