@@ -376,7 +376,7 @@ with tab_predict:
  
             except requests.exceptions.ConnectionError:
                 st.error(
-                    f"Couldn't reach the backend at `{api_url}`. "
+                    f"Couldn't reach the backend at `{predict_url}`. "
                     "Make sure your FastAPI server is running."
                 )
             except requests.exceptions.HTTPError:
