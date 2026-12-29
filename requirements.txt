@@ -4,7 +4,7 @@ pydantic
 streamlit
 requests
 pandas
-numpy
+numpy<2.6
 joblib
 scikit-learn
 tensorflow
