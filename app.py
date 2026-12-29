@@ -214,7 +214,7 @@ with st.sidebar:
     
     if st.button("Test connection"):
         try:
-            ping_resp = requests.get(f"{base_url}/ping", timeout=5)
+            ping_resp = requests.get(f"{base_url}/ping")
             if ping_resp.status_code == 200:
                 st.success("Backend is reachable.")
             else:
